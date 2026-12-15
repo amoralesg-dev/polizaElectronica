@@ -1,0 +1,786 @@
+Año,Cve CC,Descripción,Observaciones,Responsible,vs. Ppto.,Nivel,Captura Abierta,PE2000,Mod. Presupuestal,Ctrl. Ppto.,Decimal1,Fecha1,Campo1,Lógico1,Fecha Modificación,Modificó
+0,531,,,,no,0,no,no,no,no,0,?,,no,?,
+0,9001,CONTRALORIA PRESIDENCIAS,TEST 2,,no,2,no,yes,yes,yes,0,?,10,no,?,
+0,9004,MEJORES,,,no,2,no,no,no,no,0,?,11,no,?,
+0,9037,GERENCIA DE SISTEMAS,,OPENA,no,3,no,no,no,no,0,?,,no,25/02/02,TODO
+0,9038,,,,no,0,no,no,no,no,0,?,,no,?,
+2001,9000,Presidencia,PRIMER CENTRO DE COSTO DADO DE ALTA,,no,1,no,yes,yes,yes,0,?,,yes,12/2/2002,todo
+2001,9001,Gerencia Contraloría Presidencia,,,no,2,no,no,no,yes,0,?,,no,21/12/01,todo
+2001,9002,Gerencia Comunicación y Relaciones Publicas,,,no,2,no,no,no,yes,0,?,,no,21/12/01,todo
+2001,9003,Asesoría Presidencia,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9004,Seguridad,,,no,2,no,no,no,yes,0,?,,no,21/12/01,todo
+2001,9005,Holding,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9009,Gastos Especiales (Comunicación),,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9010,Gastos Especiales,,,no,2,no,no,no,yes,0,?,,no,21/12/01,todo
+2001,9011,Donativos,,,no,2,no,no,no,yes,0,?,,no,21/12/01,todo
+2001,9012,Consejos y Asambleas,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9013,Coordinador Universidad Virtual,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9020,Dirección de Recursos Humanos Corporativo,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9021,Dirección Recursos Humanos División Autopartes,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9022,Jefe Administración de Personal,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9023,Servicios Generales,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9024,Otros Beneficios y Prestaciones al personal,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9025,Gerencia Administración de la Oficina,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9026,Gerencia de Gestión Recursos Humanos,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9030,Dirección General de Finanzas y Control,,,no,1,no,no,no,yes,0,?,,yes,12/2/2002,opena
+2001,9031,Sub-Gcia. de Valuación Financiera,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9032,Gerencia General Tesoreria,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9035,Dirección de Sistemas,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9036,Gerencia  de Proyectos y Servicios,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9037,Jefatura de Tecnología y Telecomunicaciones,,,no,2,no,no,no,yes,0,?,,no,12/2/2002,opena
+2001,9038,Desarrollo de Sistemas,,,no,3,no,no,no,yes,0,?,,no,12/2/2002,TODO
+2001,9041,Jurídico Contratos y Litigios,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9043,Administración de Riesgos,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9044,Gerencia Control Financiamientos Largo Plazo,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9045,Dirección de Finanzas Corporativas,,OPENA,no,2,no,no,no,yes,0,?,,no,12/2/2002,opena
+2001,9046,Gerencia Tesorería Operativa,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9047,Gerencia Recursos Financieros Corporativos,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9048,Gerencia  Relaciones con Inversionistas,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9049,Gerencia de Analisis y Riesgos,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9050,Gerencia Control de Flujo de Efectivo,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9051,Gerencia Planeación Financiera,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9052,Gerencia Contraloría General,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9053,Gerencia Corporativa de Impuestos,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9054,Gerencia de Impuestos Corporativos,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9055,Gerencia Comercio Exterior,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9058,Dirección de Contraloría División Autopartes,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9060,Dirección Planeación Fiscal,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9061,Gerencia Contraloría Frenos y Oficinas México,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9062,Gerencia Planeación Financiera y Analisis Estrateg,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9063,Gerencia Operación Fiscal,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9064,Gerencia de Analisis Financiero y Proyectos,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9065,Gerencia Control Interno Autopartes,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9066,Gerencia de Contraloría División Suspensiones,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9067,Consolidación Autopartes,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9068,Jefe Oficinas México,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9069,Dirección General Autopartes Staff1,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9070,Dierección Jurídica Corporativa,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9072,Dirección Jurídico Autopartes,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9073,Gerencia Legal Autopartes,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9074,Gerencia Asuntos Juridicos Internacionales,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9075,Dirección Nuevos Proyectos y Aud. Interna,,,no,1,no,no,no,yes,0,?,,yes,4/2/2002,todo
+2001,9077,Dirección División Suspensiones,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9080,Dirección General División  Autopartes,,,no,1,no,no,no,yes,0,?,,yes,4/2/2002,todo
+2001,9081,Dirección Manufacturas y Calidad Staff,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9082,Dirección Manufacturas Staff,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9083,Gerencia de Desarrollo de Negocios,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9084,Gerencia Proyectos,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9085,Control de Inversiones,,,no,4,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9086,Gerencia Abastecimiento,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9087,Manufacturas Brasil,,,no,2,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9088,Gerencia Sistemas Calidad,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2001,9089,Ventas Nacionales,,,no,3,no,no,no,yes,0,?,,no,4/2/2002,todo
+2002,9000,Presidencia Ejecutiva del Consejo de Admón.,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,27/02/02,todo
+2002,9001,Contralor General de Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,3/9/2002,lmartinez
+2002,9002,Gcia. Comunicación Organización y Relaciones Púb.,,RDARIO,no,2,no,yes,yes,yes,0,?,,no,13/06/02,todo
+2002,9003,Asesoría Dirección Autopartes,,EVILLASE,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9004,Seguridad (Escoltas y Choferes Ejecutivos),,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9005,Holding,,DRESENDIZ,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9006,Asesoría Presidencia,,FGARZA,no,2,no,yes,yes,yes,0,?,,no,6/5/2002,todo
+2002,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9020,Dir. Corporativa de Recursos Humanos,,FVALDES,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9025,Jefatura de Servicios Generales,,AVALDES,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9030,Dirección General de Finanzas y Control,,SVISINTINI,no,1,no,yes,yes,yes,0,?,,yes,6/5/2002,todo
+2002,9032,Gcia. Atención a Proveedores y Finan. Especiales,,JMONTES,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9037,Gerencia de Sistemas,,RIBARRA,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9044,Gerencia Financiamientos Largo Plazo,,AOLIVO,no,4,no,no,no,no,0,?,,no,8/11/2002,todo
+2002,9045,Dirección de Finanzas Corporativas,,JTORRE,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9048,Gerencia de Relaciones con Inversionistas,,HAMADOR,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9050,Area Comunes,,,no,2,no,no,no,no,0,?,,no,8/11/2002,todo
+2002,9052,Gerencia Contraloría Corporativa,,pgomezl,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9058,Dirección de Tesorería Operativa,,CHERNAND,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9060,Dirección de Planeación Fiscal,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9062,Gcia. Planeación Financiera y Análisis Estratégico,,JJSANCHEZ,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9063,Gerencia de Operación Fiscal,,JMAGALLA,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9066,Gcia. Contraloría División Suspensiones,,JHERRERA,no,3,no,yes,yes,yes,0,?,,no,3/9/2002,lmartinez
+2002,9070,Dirección Jurídico,,GZENIZO,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9074,Gerencia de Auditoria Interna,,,no,4,no,no,no,no,0,?,,no,8/11/2002,todo
+2002,9075,Dirección de Control de Gestión,,IOLANO,no,1,no,yes,yes,yes,0,?,,yes,6/3/2002,rgonzalez
+2002,9077,Dirección División Suspensiones,,EMADERO,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9080,Dirección General División Autopartes,,EVILLASE,no,1,no,yes,yes,yes,0,?,,yes,27/02/02,todo
+2002,9083,Gerencia de Desarrollo de Negocios,,JSAENZ,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9086,Gerencia de Abastecimiento,,ARAMIREZ,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2002,9087,Dirección Brasil,,EVILLASE,no,2,no,yes,yes,yes,0,?,,no,6/5/2002,todo
+2002,9088,Gerencia de Calidad Staff,,CMARTINEZ,no,3,no,yes,yes,yes,0,?,,no,6/5/2002,todo
+2002,9089,Gerencia Ventas Nacionales,,CMARTINEZ,no,3,no,yes,yes,yes,0,?,,no,3/10/2002,todo
+2002,9090,MUELLES PIEDRAS NEGRAS,Registro sólo para auxiliares de Sintes.,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9000,Presidencia Ejecutiva del Consejo de Admón.,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,27/02/02,todo
+2003,9001,Contralor General de Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,3/9/2002,lmartinez
+2003,9002,Gcia. Comunicación Organización y Relaciones Púb.,,RDARIO,no,3,no,yes,yes,yes,0,?,,no,6/2/2003,todo
+2003,9003,Asesoría Dirección Autopartes,,EVILLASE,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9004,Seguridad (Escoltas y Choferes Ejecutivos),,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9005,Holding,,DRESENDIZ,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9006,Asesoría Presidencia,,FGARZA,no,2,no,yes,yes,yes,0,?,,no,6/5/2002,todo
+2003,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9020,Dir. Corporativa de Recursos Humanos,,FVALDES,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9025,Jefatura de Servicios Generales,,AVALDES,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9030,Dirección General de Finanzas y Control,,SVISINTINI,no,1,no,yes,yes,yes,0,?,,yes,6/5/2002,todo
+2003,9037,Gerencia de Tecnologias de Información,,RIBARRA,no,2,no,yes,yes,yes,0,?,,no,6/2/2003,todo
+2003,9044,Gerencia Financiamientos Largo Plazo,,AOLIVO,no,3,no,no,no,no,0,?,,no,6/2/2003,todo
+2003,9045,Dirección de Finanzas Corporativas,,JTORRE,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9048,Gerencia de Relaciones con Inversionistas,,HAMADOR,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9050,Area Comunes,,,no,1,no,no,no,yes,0,?,,yes,6/2/2003,todo
+2003,9052,Gerencia Contraloría Corporativa,,pgomezl,no,3,no,yes,yes,yes,0,?,,no,3/6/2003,avalle
+2003,9058,Dirección de Tesorería Operativa,,CHERNAND,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9060,Dirección de Planeación Fiscal,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9062,Gcia. Planeación Financiera y Análisis Estratégico,,EBOCANEGRA,no,3,no,yes,yes,yes,0,?,,no,3/6/2003,avalle
+2003,9063,Gerencia de Operación Fiscal,,JMAGALLA,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9066,Gcia. Contraloría División Suspensiones,,DQUIROZ,no,3,no,yes,yes,yes,0,?,,no,18/09/03,TODO
+2003,9070,Dirección Jurídico,,GZENIZO,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9074,Gerencia de Auditoria Interna,,,no,2,no,no,no,no,0,?,,no,6/2/2003,todo
+2003,9075,Dirección de Control de Gestión,,IOLANO,no,1,no,yes,yes,yes,0,?,,yes,6/3/2002,rgonzalez
+2003,9077,Dirección División Suspensiones,,EMADERO,no,2,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9080,Dirección General División Autopartes,,EVILLASE,no,1,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2003,9086,Gerencia de Abastecimiento,,ARAMIREZ,no,3,no,yes,yes,yes,0,?,,no,6/3/2002,rgonzalez
+2003,9089,Gerencia Ventas Nacionales,,CMARTINEZ,no,3,no,yes,yes,yes,0,?,,no,3/10/2002,todo
+2003,9090,MUELLES PIEDRAS NEGRAS,Registro para efectos de Auxiliares en Sintes,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9091,MUELLES XALOSTOC,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9092,RASSINI FRENOS,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9093,BYPASA,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9094,BREMBO RASSINI,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9095,BRASIL,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9096,RODAMEX INDUSTRIAL,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9097,GASTOS ESPECIALES (COMUN,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9098,CURTIS,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,9099,SANLUIS CORPORACION,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2003,ADCONSA,ADCONSA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,AFILSA C,AFILSA C,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,BREMBO,BREMBO,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,BYPASA,BYPASA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,CIARASSINI,CIARASSINI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,COLON,COLON,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,CORPEMPM,CORPEMPM,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,CORPSUDA,CORPSUDA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,COTURSA,COTURSA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,CURTIS,CURTIS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,DMC,DMC,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,FRENOS,FRENOS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,FUNDIMAK,FUNDIMAK,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,INMOB-RA,INMOB-RA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,LEXA,LEXA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,MANRASSI,MANRASSI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,MUEPIENE,MUEPIENE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,MUEXALOS,MUEXALOS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,NHK,NHK,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RASSAUTO,RASSAUTO,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RASSICS,RASSICS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RASSINI,RASSINI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RASSINTE,RASSINTE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RESPIENE,RESPIENE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,RODAMEX,RODAMEX,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,SERVRASSI,SERVRASSI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,SISA,SISA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,SLDEVEL,SLDEVEL,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,STAFF,STAFF,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,SUSPENSION,SUSPENSION,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2003,VISTEON,VISTEON,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,9000,Presidencia Ejecutiva del Consejo de Admón.,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2004,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,2/2/2004,lmartinez
+2004,9002,Gcia. Comunicación Organización y Relaciones Púb.,,RDARIO,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9004,Seguridad (Escoltas y Choferes Ejecutivos),,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9005,Holding,,DRESENDIZ,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9020,Dir. Corporativa de Recursos Humanos,,FVALDES,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9025,Administración de la Oficina,,AVALDES,no,3,no,yes,yes,yes,0,?,,no,2/2/2004,lmartinez
+2004,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,1,no,yes,yes,yes,0,?,,yes,6/2/2004,lmartinez
+2004,9037,Gerencia de Tecnologias de Información,,RIBARRA,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9044,Gerencia Financiamientos Largo Plazo,,AOLIVO,no,3,no,no,no,no,0,?,,no,23/01/04,avalle
+2004,9045,Dirección de Finanzas Corporativas,,JTORRE,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9048,Gerencia de Relaciones con Inversionistas,,HAMADOR,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9050,Area Comunes,,,no,1,no,no,no,yes,0,?,,yes,23/01/04,avalle
+2004,9052,Gerencia Contraloría Corporativa,,pgomezl,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9053,Gerencia de Planeación Fiscal,,JMAGALLA,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9058,Gcia. de Tesorería Operativa,,CHERNAND,no,2,no,yes,yes,yes,0,?,,no,6/2/2004,lmartinez
+2004,9060,Dirección de Control de Gestión,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2004,9062,Gcia. de Planeación Financiera,,EBOCANEGRA,no,3,no,yes,yes,yes,0,?,,no,6/2/2004,lmartinez
+2004,9063,Gerencia de Operación Fiscal,,JMAGALLA,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9066,Gcia. Contraloría División Suspensiones,,DQUIROZ,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9070,Dirección Jurídico,,GZENIZO,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9074,Gerencia de Auditoria Interna,,MJAIME,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9075,Dirección de Auditoría y Proy. Especiales,,IOLANO,no,1,no,yes,yes,yes,0,?,,yes,6/2/2004,lmartinez
+2004,9077,Dirección División Suspensiones,,EMADERO,no,2,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9080,Dirección General División Autopartes,,EVILLASE,no,1,no,yes,yes,yes,0,?,,yes,23/01/04,avalle
+2004,9086,Gerencia de Abastecimiento,,ARAMIREZ,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9089,Gerencia Ventas Nacionales,,CMARTINEZ,no,3,no,yes,yes,yes,0,?,,no,23/01/04,avalle
+2004,9090,MUELLES PIEDRAS NEGRAS,Registro para efectos de Auxiliares en Sintes,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9091,MUELLES XALOSTOC,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9092,RASSINI FRENOS,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9093,BYPASA,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9094,BREMBO RASSINI,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9095,BRASIL,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9096,RODAMEX INDUSTRIAL,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9097,GASTOS ESPECIALES (COMUN,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9098,CURTIS,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,9099,SANLUIS CORPORACION,,,no,0,no,yes,no,no,0,?,,no,24/01/03,TODO
+2004,ADCONSA,ADCONSA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,AFILSA C,AFILSA C,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,BREMBO,BREMBO,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,BYPASA,BYPASA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,CIARASSINI,CIARASSINI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,COLON,COLON,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,CORPEMPM,CORPEMPM,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,CORPSUDA,CORPSUDA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,COTURSA,COTURSA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,CURTIS,CURTIS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,DMC,DMC,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,FRENOS,FRENOS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,FUNDIMAK,FUNDIMAK,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,INMOB-RA,INMOB-RA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,LEXA,LEXA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,MANRASSI,MANRASSI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,MUEPIENE,MUEPIENE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,MUEXALOS,MUEXALOS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,NHK,NHK,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,RASSAUTO,RASSAUTO,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,RASSICS,RASSICS,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,RASSINI,RASSINI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,RASSINTE,RASSINTE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,REPUESTO,REPUESTO,,,no,0,no,no,no,no,0,?,,no,4/10/2004,efranco
+2004,RESPIENE,RESPIENE,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,RODAMEX,RODAMEX,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,SEPRASA,SEPRASA,,,no,0,no,no,no,no,0,?,,no,4/10/2004,efranco
+2004,SERVRASSI,SERVRASSI,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,SISA,SISA,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,SLDEVEL,SLDEVEL,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,STAFF,STAFF,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,SUSPENSION,SUSPENSION,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2004,VISTEON,VISTEON,Sólo para Sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+2005,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2005,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9002,Coordinador de Comunicación y Rels. Publicas,,RDARIO,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2005,9037,Gerencia de Tecnología de Información,,RIBARRA,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,AOLIVO,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,2/2/2005,ibrito
+2005,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9058,Gerencia de Tesorería,,CHERNAND,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9060,Dirección General de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2005,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,,no,12/8/2005,todo
+2005,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,,yes,2/2/2005,ibrito
+2005,9086,Gerencia de Abastecimientos,,ARAMIREZ,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2005,9089,Gerencia de Calidad Staff,,CMARTINEZ,no,4,no,yes,yes,yes,0,?,,no,2/2/2005,ibrito
+2006,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,2/2/2005,ibrito
+2006,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,2/2/2005,ibrito
+2006,9002,Coordinador de Comunicación y Rels. Publicas,,RDARIO,no,4,no,yes,yes,yes,0,?,54,no,2/2/2005,ibrito
+2006,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,2/2/2005,ibrito
+2006,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,55,no,2/2/2005,ibrito
+2006,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,2/2/2005,ibrito
+2006,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,56,no,2/2/2005,ibrito
+2006,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,57,no,2/2/2005,ibrito
+2006,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,2/2/2005,ibrito
+2006,9037,Gerencia de Tecnología de Información,,RIBARRA,no,3,no,yes,yes,yes,0,?,58,no,2/2/2005,ibrito
+2006,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,AOLIVO,no,3,no,yes,yes,yes,0,?,21,no,2/2/2005,ibrito
+2006,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,2/2/2005,ibrito
+2006,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,2/2/2005,ibrito
+2006,9058,Gerencia de Tesorería,,CHERNAND,no,3,no,yes,yes,yes,0,?,23,no,2/2/2005,ibrito
+2006,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,31/01/06,lmartinez
+2006,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,2/2/2005,ibrito
+2006,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,2/2/2005,ibrito
+2006,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,2/2/2005,ibrito
+2006,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,2/2/2005,ibrito
+2006,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,2/2/2005,ibrito
+2006,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,2/2/2005,ibrito
+2006,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,12/8/2005,todo
+2006,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,45,yes,2/2/2005,ibrito
+2006,9086,Gerencia de Abastecimientos,,ARAMIREZ,no,4,no,yes,yes,yes,0,?,46,no,2/2/2005,ibrito
+2006,9089,Gerencia de Calidad Staff,,CMARTINEZ,no,4,no,yes,yes,yes,0,?,47,no,2/2/2005,ibrito
+2007,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,2/2/2005,ibrito
+2007,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,2/2/2005,ibrito
+2007,9002,Coordinador de Comunicación y Rels. Publicas,,RDARIO,no,4,no,yes,yes,yes,0,?,54,no,2/2/2005,ibrito
+2007,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,2/2/2005,ibrito
+2007,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,55,no,2/2/2005,ibrito
+2007,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,2/2/2005,ibrito
+2007,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,56,no,2/2/2005,ibrito
+2007,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,57,no,2/2/2005,ibrito
+2007,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,2/2/2005,ibrito
+2007,9037,Gerencia de Tecnología de Información,,RIBARRA,no,3,no,yes,yes,yes,0,?,58,no,2/2/2005,ibrito
+2007,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,AOLIVO,no,3,no,yes,yes,yes,0,?,21,no,2/2/2005,ibrito
+2007,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,2/2/2005,ibrito
+2007,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,2/2/2005,ibrito
+2007,9058,Gerencia de Tesorería,,CHERNAND,no,3,no,yes,yes,yes,0,?,23,no,2/2/2005,ibrito
+2007,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,31/01/06,lmartinez
+2007,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,2/2/2005,ibrito
+2007,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,2/2/2005,ibrito
+2007,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,2/2/2005,ibrito
+2007,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,2/2/2005,ibrito
+2007,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,2/2/2005,ibrito
+2007,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,2/2/2005,ibrito
+2007,9077,Dirección Grupo Suspensiones,,EMADERO,no,3,no,yes,yes,yes,0,?,44,no,13/09/07,todo
+2007,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,45,yes,2/2/2005,ibrito
+2007,9086,Gerencia de Abastecimientos,,ARAMIREZ,no,4,no,yes,yes,yes,0,?,46,no,2/2/2005,ibrito
+2007,9089,Gerencia de Calidad Staff,,CMARTINEZ,no,4,no,yes,yes,yes,0,?,47,no,2/2/2005,ibrito
+2008,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,2/2/2005,ibrito
+2008,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,2/2/2005,ibrito
+2008,9002,Coordinador de Comunicación y Rels. Publicas,,FVALDES,no,4,no,yes,yes,yes,0,?,54,no,5/2/2009,todo
+2008,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,2/2/2005,ibrito
+2008,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,55,no,2/2/2005,ibrito
+2008,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,2/2/2005,ibrito
+2008,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,56,no,2/2/2005,ibrito
+2008,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,57,no,2/2/2005,ibrito
+2008,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,2/2/2005,ibrito
+2008,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,58,no,5/2/2009,todo
+2008,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,AOLIVO,no,3,no,yes,yes,yes,0,?,21,no,2/2/2005,ibrito
+2008,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,2/2/2005,ibrito
+2008,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,2/2/2005,ibrito
+2008,9058,Gerencia de Tesorería,,EFRANCO,no,3,no,yes,yes,yes,0,?,23,no,29/09/08,todo
+2008,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,31/01/06,lmartinez
+2008,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,2/2/2005,ibrito
+2008,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,2/2/2005,ibrito
+2008,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,2/2/2005,ibrito
+2008,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,2/2/2005,ibrito
+2008,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,2/2/2005,ibrito
+2008,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,2/2/2005,ibrito
+2008,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,6/2/2008,todo
+2008,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,45,yes,2/2/2005,ibrito
+2008,9086,Gerencia de Abastecimientos,,ARAMIREZ,no,4,no,yes,yes,yes,0,?,46,no,2/2/2005,ibrito
+2008,9089,Gerencia de Calidad Staff,,CMARTINEZ,no,4,no,yes,yes,yes,0,?,47,no,2/2/2005,ibrito
+2009,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,2/2/2005,ibrito
+2009,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,2/2/2005,ibrito
+2009,9002,Coordinador de Comunicación y Rels. Publicas,,FVALDES,no,4,no,yes,yes,yes,0,?,54,no,2/3/2009,todo
+2009,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,2/2/2005,ibrito
+2009,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,55,no,2/2/2005,ibrito
+2009,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,2/2/2005,ibrito
+2009,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,56,no,2/2/2005,ibrito
+2009,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,57,no,2/2/2005,ibrito
+2009,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,2/2/2005,ibrito
+2009,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,58,no,2/3/2009,todo
+2009,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,SVISINTINI,no,3,no,yes,yes,yes,0,?,21,no,2/3/2009,todo
+2009,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,2/2/2005,ibrito
+2009,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,2/2/2005,ibrito
+2009,9058,Gerencia de Tesorería,,EFRANCO,no,3,no,yes,yes,yes,0,?,23,no,29/09/08,todo
+2009,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,31/01/06,lmartinez
+2009,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,2/2/2005,ibrito
+2009,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,2/2/2005,ibrito
+2009,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,2/2/2005,ibrito
+2009,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,2/2/2005,ibrito
+2009,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,2/2/2005,ibrito
+2009,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,2/2/2005,ibrito
+2009,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,2/3/2009,todo
+2009,9078,Mario,,MPEREZ,no,4,no,yes,yes,yes,0,?,,no,16/10/09,todo
+2009,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,45,yes,2/2/2005,ibrito
+2009,9086,Gerencia de Abastecimientos,,JAPEREZ,no,4,no,yes,yes,yes,0,?,46,no,2/3/2009,todo
+2009,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,47,no,2/3/2009,todo
+2010,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2010,9001,Servicios Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,8/2/2010,ibrito
+2010,9002,Coordinador de Comunicación y Rels. Publicas,,FVALDES,no,4,no,yes,yes,yes,0,?,55,no,8/2/2010,ibrito
+2010,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2010,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,56,no,8/2/2010,ibrito
+2010,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2010,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,57,no,8/2/2010,ibrito
+2010,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,58,no,8/2/2010,ibrito
+2010,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,8/2/2010,ibrito
+2010,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,59,no,8/2/2010,ibrito
+2010,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,SVISINTINI,no,3,no,yes,yes,yes,0,?,21,no,8/2/2010,ibrito
+2010,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2010,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2010,9058,Gerencia de Tesorería,,EFRANCO,no,3,no,yes,yes,yes,0,?,23,no,8/2/2010,ibrito
+2010,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2010,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,8/2/2010,ibrito
+2010,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2010,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,8/2/2010,ibrito
+2010,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,8/2/2010,ibrito
+2010,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2010,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2010,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,8/2/2010,ibrito
+2010,9078,Gte. Plan. Est. y Proy. Especial,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,12/1/2011,ibrito
+2010,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,46,yes,8/2/2010,ibrito
+2010,9086,Gerencia de Abastecimientos,,JAPEREZ,no,4,no,yes,yes,yes,0,?,47,no,8/2/2010,ibrito
+2010,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,48,no,8/2/2010,ibrito
+2011,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2011,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2011,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,55,no,20/09/11,lmartinez
+2011,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2011,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,56,no,8/2/2010,ibrito
+2011,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2011,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,57,no,8/2/2010,ibrito
+2011,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,58,no,8/2/2010,ibrito
+2011,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,8/2/2010,ibrito
+2011,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,59,no,8/2/2010,ibrito
+2011,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,SVISINTINI,no,3,no,yes,yes,yes,0,?,21,no,8/2/2010,ibrito
+2011,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2011,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2011,9058,Gerencia de Tesorería,,EFRANCO,no,3,no,yes,yes,yes,0,?,23,no,8/2/2010,ibrito
+2011,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2011,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,8/2/2010,ibrito
+2011,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2011,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,8/2/2010,ibrito
+2011,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,8/2/2010,ibrito
+2011,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2011,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2011,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,8/2/2010,ibrito
+2011,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2011,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,46,yes,8/2/2010,ibrito
+2011,9086,Gerencia de Abastecimientos,,JAPEREZ,no,4,no,yes,yes,yes,0,?,47,no,8/2/2010,ibrito
+2011,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,48,no,8/2/2010,ibrito
+2012,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2012,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2012,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,55,no,20/09/11,lmartinez
+2012,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2012,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,56,no,8/2/2010,ibrito
+2012,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2012,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,57,no,8/2/2010,ibrito
+2012,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,58,no,8/2/2010,ibrito
+2012,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,8/2/2010,ibrito
+2012,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,59,no,8/2/2010,ibrito
+2012,9044,Gerencia de Rec. Financ. y Relación c/Invers.,,SVISINTINI,no,3,no,yes,yes,yes,0,?,21,no,8/2/2010,ibrito
+2012,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2012,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2012,9058,Gerencia de Tesorería,,EFRANCO,no,3,no,yes,yes,yes,0,?,23,no,8/2/2010,ibrito
+2012,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2012,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,25,no,8/2/2010,ibrito
+2012,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2012,9066,Contraloria Autopartes,,DQUIROZ,no,4,no,yes,yes,yes,0,?,43,no,8/2/2010,ibrito
+2012,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,8/2/2010,ibrito
+2012,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2012,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2012,9077,Dirección Grupo Suspensiones,,IRIVERO,no,3,no,yes,yes,yes,0,?,44,no,8/2/2010,ibrito
+2012,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2012,9080,Dirección General Rassini Suspensiones,,EVILLASE,no,2,no,yes,yes,yes,0,?,46,yes,8/2/2010,ibrito
+2012,9086,Gerencia de Abastecimientos,,JAPEREZ,no,4,no,yes,yes,yes,0,?,47,no,8/2/2010,ibrito
+2012,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,48,no,8/2/2010,ibrito
+2013,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2013,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2013,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,61,no,20/09/11,lmartinez
+2013,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2013,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,62,no,8/2/2010,ibrito
+2013,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2013,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2013,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,64,no,8/2/2010,ibrito
+2013,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,8/2/2010,ibrito
+2013,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,65,no,10/10/2013,todo
+2013,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2013,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2013,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2013,9058,Gerencia de Tesorería,,EFRANCO,no,5,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2013,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2013,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2013,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2013,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2013,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,8/2/2010,ibrito
+2013,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2013,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2013,9077,Dir. Gral. SANLUIS Rassini Norteamérica,,IRIVERO,no,2,no,yes,yes,yes,0,?,44,yes,7/3/2013,todo
+2013,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2013,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2013,9080,Dir. Gral. SANLUIS Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,54,yes,16/01/13,lmartinez
+2013,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,no,8/2/2010,ibrito
+2014,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2014,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2014,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,62,no,20/09/11,lmartinez
+2014,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2014,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2014,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2014,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,64,no,8/2/2010,ibrito
+2014,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2014,9030,Dirección General de Finanzas y CFO,,SVISINTINI,no,2,no,yes,yes,yes,0,?,20,yes,8/2/2010,ibrito
+2014,9037,Gerencia de Tecnología de Información,,OPENA,no,3,no,yes,yes,yes,0,?,66,no,10/10/2013,todo
+2014,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2014,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2014,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2014,9058,Gerencia de Tesorería,,EFRANCO,no,5,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2014,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2014,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2014,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2014,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2014,9070,Dirección Jurídica,,GZENIZO,no,3,no,yes,yes,yes,0,?,27,no,8/2/2010,ibrito
+2014,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2014,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2014,9077,Dir. Gral. SANLUIS Rassini Norteamérica,,IRIVERO,no,2,no,yes,yes,yes,0,?,44,yes,7/3/2013,todo
+2014,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2014,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2014,9080,Dir. Gral. SANLUIS Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,55,yes,16/01/13,lmartinez
+2014,9086,Dir.Resortes Norte América,,IBRITO,no,3,no,yes,yes,yes,0,?,48,no,12/1/2015,todo
+2014,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,no,8/2/2010,ibrito
+2015,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2015,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2015,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,62,no,20/09/11,lmartinez
+2015,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2015,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2015,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2015,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,64,no,8/2/2010,ibrito
+2015,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2015,9030,Dirección General de Finanzas y CFO,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,20,yes,26/03/15,todo
+2015,9037,Gerencia de Tecnología de Información,,LMAURY,no,3,no,yes,yes,yes,0,?,66,no,28/10/15,todo
+2015,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2015,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2015,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2015,9058,Gerencia de Tesorería,,EFRANCO,no,5,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2015,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2015,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2015,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2015,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2015,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,27,no,24/11/15,todo
+2015,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2015,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2015,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,44,yes,24/11/15,todo
+2015,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2015,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2015,9080,Dir. Gral. Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,55,yes,6/8/2015,ibrito
+2015,9086,Dir.Resortes Norte América,,IBRITO,no,0,no,yes,yes,yes,0,?,48,no,12/11/2014,TODO
+2015,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,no,8/2/2010,ibrito
+2016,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,7/9/2016,ibrito
+2016,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2016,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,62,no,20/09/11,lmartinez
+2016,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2016,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2016,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2016,9020,Dirección de Recursos Humanos,,EGUILLEN,no,3,no,yes,yes,yes,0,?,64,no,23/01/17,ibrito
+2016,9021,Direccion de Recursos Humano,,EGUILLEN,no,3,no,yes,yes,yes,0,?,67,no,7/12/2016,todo
+2016,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2016,9030,Dirección General de Finanzas y CFO,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,20,yes,26/03/15,todo
+2016,9037,Gerencia de Tecnología de Información,,LMAURY,no,3,no,yes,yes,yes,0,?,66,no,28/10/15,todo
+2016,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2016,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2016,9052,Direccion Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,7/9/2016,ibrito
+2016,9058,Gerencia de Tesorería,,OMARTINEZ,no,5,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2016,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2016,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2016,9063,Gerencia Corporativa de Impuestos,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,7/9/2016,ibrito
+2016,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2016,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,27,no,24/11/15,todo
+2016,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2016,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2016,9077,Dir. Gral. Rassini,,SSOSA,no,2,no,yes,yes,yes,0,?,44,yes,10/2/2016,ibrito
+2016,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2016,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2016,9080,Dir. Gral. Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,55,yes,6/8/2015,ibrito
+2016,9086,Dir.Resortes Norte América,,IBRITO,no,0,no,yes,yes,yes,0,?,48,no,12/11/2014,TODO
+2016,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,no,8/2/2010,ibrito
+2017,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2017,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2017,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,22,no,20/09/11,lmartinez
+2017,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2017,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2017,9010,Logística de Negocio,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,2/2/2017,mrobledo
+2017,9020,Dirección de Recursos Humanos,,EGUILLEN,no,3,no,yes,yes,yes,0,?,64,no,23/01/17,ibrito
+2017,9021,Admón. Costos Oficina,,MGUTIERREZ,no,3,no,yes,yes,yes,0,?,67,no,7/6/2017,mrobledo
+2017,9022,Recursos Humanos Corporativo,,MPEREZ,no,3,no,yes,yes,yes,0,?,,no,25/04/19,mrobledo
+2017,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2017,9037,Gerencia de Tecnología de Información,,LMAURY,no,3,no,yes,yes,yes,0,?,66,no,28/10/15,todo
+2017,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,23,no,8/2/2017,todo
+2017,9050,Areas Comunes,,,no,2,no,yes,yes,yes,0,?,66,yes,10/3/2017,todo
+2017,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2017,9058,Gerencia de Tesorería,,OMARTINEZ,no,4,no,yes,yes,yes,0,?,25,no,28/06/17,ibrito
+2017,9060,Dirección de Finanzas,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,26,yes,8/2/2017,todo
+2017,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,4,no,yes,yes,yes,0,?,27,no,8/2/2017,todo
+2017,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,28,no,8/2/2010,ibrito
+2017,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2017,9070,Dirección Jurídica,,JPROSAS,no,2,no,yes,yes,yes,0,?,13,no,16/02/17,todo
+2017,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,37,no,8/2/2010,ibrito
+2017,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,38,yes,8/2/2010,ibrito
+2017,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,45,yes,24/11/15,todo
+2017,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,46,no,20/09/11,lmartinez
+2017,9079,Gcia Corporativa TI,,JAPEREZ,no,4,no,yes,yes,yes,0,?,48,no,15/11/17,ibrito
+2017,9086,Dir.Resortes Norte América,,IBRITO,no,3,no,yes,yes,yes,0,?,49,no,8/2/2017,todo
+2017,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,47,no,8/2/2010,ibrito
+2018,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,7/3/2018,ibrito
+2018,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2018,9002,Coordinador de Comunicación y Rels. Públicas,,BMUNOZ,no,4,no,yes,yes,yes,0,?,22,no,5/9/2018,mrobledo
+2018,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2018,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2018,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2018,9020,Dirección de Recursos Humanos,,EGUILLEN,no,3,no,yes,yes,yes,0,?,64,no,6/2/2018,ibrito
+2018,9021,Dirección de Recursos Humanos,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,67,no,12/2/2018,ibrito
+2018,9022,Recursos Humanos Corporativo,,EGUILLEN,no,4,no,yes,yes,yes,0,?,,no,25/04/19,mrobledo
+2018,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,12/2/2018,ibrito
+2018,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2018,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,66,yes,8/2/2010,ibrito
+2018,9052,Contraloria General,,pgomezl,no,4,yes,yes,yes,yes,0,?,24,no,15/08/18,mrobledo
+2018,9058,Gerencia de Tesorería,,OMARTINEZ,no,4,no,yes,yes,yes,0,?,25,no,8/1/2018,ibrito
+2018,9060,Dirección de Finanzas,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,26,yes,12/2/2018,ibrito
+2018,9062,Gerencia de Planeación Financiera,,BMUNOZ,no,4,no,yes,yes,yes,0,?,27,no,5/9/2018,mrobledo
+2018,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,28,no,8/2/2010,ibrito
+2018,9070,Dirección Jurídica,,JPROSAS,no,2,no,yes,yes,yes,0,?,13,no,24/11/15,todo
+2018,9074,Dirección de Auditoria,,JCCOLLAZO,no,3,no,yes,yes,yes,0,?,37,no,10/4/2018,ibrito
+2018,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,38,yes,8/2/2010,ibrito
+2018,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,45,yes,24/11/15,todo
+2018,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,46,no,20/09/11,lmartinez
+2018,9079,Gcia Corporativa TI,,JAPEREZ,no,4,no,yes,yes,yes,0,?,48,no,6/2/2018,ibrito
+2018,9086,Dir.Resortes Norte América,,FFREYRE,no,3,no,yes,yes,yes,0,?,49,no,6/2/2018,ibrito
+2018,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,47,no,8/2/2010,ibrito
+2019,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2019,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2019,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,5,no,yes,yes,yes,0,?,62,no,26/04/19,mrobledo
+2019,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2019,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2019,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2019,9020,Recursos Humanos Corporativo,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,64,no,19/09/19,mrobledo
+2019,9021,Admon Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,no,25/04/19,mrobledo
+2019,9022,Dirección Recursos Humanos,,EGUILLEN,no,4,no,yes,yes,yes,0,?,,no,19/09/19,mrobledo
+2019,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2019,9030,Dirección General de Finanzas y CFO,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,20,yes,26/03/15,todo
+2019,9037,Gerencia de Tecnología de Información,,LMAURY,no,3,no,yes,yes,yes,0,?,66,no,28/10/15,todo
+2019,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2019,9050,Areas Comunes,,,no,3,no,no,no,yes,0,?,,yes,26/04/19,mrobledo
+2019,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2019,9058,Gerencia de Tesorería,,EFRANCO,no,4,no,yes,yes,yes,0,?,23,no,26/04/19,mrobledo
+2019,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2019,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2019,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2019,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2019,9070,Dirección Jurídica,,JPROSAS,no,2,no,yes,yes,yes,0,?,27,no,26/04/19,mrobledo
+2019,9074,Dirección de Auditoría,,VMSILVA,no,5,no,yes,yes,yes,0,?,35,no,26/04/19,mrobledo
+2019,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2019,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,44,yes,24/11/15,todo
+2019,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2019,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2019,9080,Dir. Gral. Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,55,yes,6/8/2015,ibrito
+2019,9086,Dir.Resortes Norte América,,FFREYRE,no,4,no,yes,yes,yes,0,?,48,no,26/04/19,mrobledo
+2019,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,no,8/2/2010,ibrito
+2020,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,9,yes,8/2/2010,ibrito
+2020,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2020,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2020,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2020,9010,Logistica de Negocio,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,23/09/19,mrobledo
+2020,9020,Recursos Humanos Oficinas Centrales,,MGUTIERREZ,no,5,no,yes,yes,yes,0,?,64,no,27/09/19,mrobledo
+2020,9021,Administración de la Oficina,,MGUTIERREZ,no,5,no,yes,yes,yes,0,?,,no,27/09/19,mrobledo
+2020,9022,Dirección Recursos Humanos,,EGUILLEN,no,4,no,no,no,no,0,?,,no,24/09/19,mrobledo
+2020,9025,Administración de la Oficina,,MPEREZ,no,5,no,yes,yes,yes,0,?,65,no,27/09/19,mrobledo
+2020,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2020,9058,Gerencia de Tesorería,,LEDIAZ,no,5,no,yes,yes,yes,0,?,23,no,23/09/19,mrobledo
+2020,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2020,9062,Gerencia de Planeación Financiera,,BMUNOZ,no,5,no,yes,yes,yes,0,?,25,no,23/09/19,mrobledo
+2020,9063,Gerencia Fiscal,,JMAGALLA,no,0,no,yes,yes,yes,0,?,26,no,27/09/19,mrobledo
+2020,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,27,no,24/11/15,todo
+2020,9074,Dirección Auditoria Interna,,VMSILVA,no,3,no,yes,yes,yes,0,?,35,no,23/09/19,mrobledo
+2020,9075,Dirección de Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,23/09/19,mrobledo
+2020,9077,Dirección General,,SSOSA,no,2,no,yes,yes,yes,0,?,44,yes,23/09/19,mrobledo
+2020,9078,Dirección Planeación Estrategica,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,23/09/19,mrobledo
+2020,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2020,9086,Dir.Resortes Norte América,,LBLANCO,no,4,no,yes,yes,yes,0,?,48,no,24/09/19,mrobledo
+2021,9000,Direccion Presidencia,,SCISNEROS,no,2,yes,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2021,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,10,no,20/09/11,lmartinez
+2021,9002,Coordinador de Comunicación y Rels. Públicas,,FVALDES,no,4,no,yes,yes,yes,0,?,62,no,20/09/11,lmartinez
+2021,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,11,no,8/2/2010,ibrito
+2021,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,63,no,8/2/2010,ibrito
+2021,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,12,no,8/2/2010,ibrito
+2021,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,64,no,8/2/2010,ibrito
+2021,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,65,no,8/2/2010,ibrito
+2021,9030,Dirección General de Finanzas y CFO,,JSANCHEZ,no,2,no,yes,yes,yes,0,?,20,yes,26/03/15,todo
+2021,9037,Gerencia de Tecnología de Información,,LMAURY,no,3,no,yes,yes,yes,0,?,66,no,28/10/15,todo
+2021,9044,Subdir. de. Finanzas y Relación c/Invers.,,JSANCHEZ,no,4,no,yes,yes,yes,0,?,21,no,11/2/2013,todo
+2021,9050,Areas Comunes,,,no,2,no,no,no,yes,0,?,,yes,8/2/2010,ibrito
+2021,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,22,no,8/2/2010,ibrito
+2021,9058,Gerencia de Tesorería,,EFRANCO,no,5,no,yes,yes,yes,0,?,23,no,11/2/2013,todo
+2021,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,24,no,8/2/2010,ibrito
+2021,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,25,no,11/2/2013,todo
+2021,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,26,no,8/2/2010,ibrito
+2021,9066,Contraloria Autopartes,,DQUIROZ,no,3,no,yes,yes,yes,0,?,43,no,11/2/2013,todo
+2021,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,27,no,24/11/15,todo
+2021,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,35,no,8/2/2010,ibrito
+2021,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,36,yes,8/2/2010,ibrito
+2021,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,44,yes,24/11/15,todo
+2021,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,45,no,20/09/11,lmartinez
+2021,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,47,no,5/11/2013,todo
+2021,9080,Dir. Gral. Rassini Sudamérica,,EVILLASE,no,2,no,yes,yes,yes,0,?,55,yes,6/8/2015,ibrito
+2021,9086,Dir.Resortes Norte América,,IBRITO,no,0,no,yes,yes,yes,0,?,48,no,12/11/2014,TODO
+2021,9089,Gerencia de Calidad Staff,,JCRUZ,no,4,no,yes,yes,yes,0,?,46,yes,6/10/2021,rpalacio
+2022,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9005,Holding,,DRESENDIZ,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9010,Gastos Especiales,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9020,Dirección de Recursos Humanos,,FVALDES,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9022,Direccion de RH,,EGUILLEN,no,2,no,yes,yes,yes,0,?,,yes,7/10/2021,rpalacio
+2022,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9052,Contraloria General,,pgomezl,no,4,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9058,Gerencia de Tesorería,,EFRANCO,no,5,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9062,Gerencia de Planeación Financiera,,EBOCANEGRA,no,5,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9074,Gerencia de Auditoria y Proyectos Especiales,,MJAIME,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2022,9079,Gcia Corporativa TI,,RHERNANDEZ,no,3,no,yes,yes,yes,0,?,,yes,6/10/2021,rpalacio
+2023,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9005,Holding,,JMEDINA,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9010,Gastos Especiales,,JMEDINA,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9020,Dirección de Recursos Humanos,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9022,Direccion de RH,,EGUILLEN,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9052,Contraloria General,,JMEDINA,no,4,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9058,Gerencia de Tesorería,,LEDIAZ,no,5,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9062,Gerencia de Planeación Financiera,,CREDONDO,no,5,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9074,Gerencia de Auditoria y Proyectos Especiales,,VMSILVA,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2023,9079,Gcia Corporativa TI,,JAPEREZ,no,3,no,yes,yes,yes,0,?,,yes,2/9/2022,rpalacio
+2024,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9005,Holding,,JMEDINA,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9010,Gastos Especiales,,JMEDINA,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9020,Dirección de Recursos Humanos,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9022,Direccion de RH,,EGUILLEN,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9052,Contraloria General,,JMEDINA,no,4,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9058,Gerencia de Tesorería,,LEDIAZ,no,5,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9062,Gerencia de Planeación Financiera,,CREDONDO,no,5,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9074,Gerencia de Auditoria y Proyectos Especiales,,VMSILVA,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9075,Dirección de Auditoria y Proyectos Especiales,,IOLANO,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9079,Gcia Corporativa TI,,JAPEREZ,no,3,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2024,9089,Gerencia Bypasa,,,no,2,no,yes,yes,yes,0,?,,yes,19/09/23,rpalacio
+2025,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9005,Holding,,JMEDINA,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9010,Gastos Especiales,,JMEDINA,no,2,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9020,Dirección de Recursos Humanos,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9022,Direccion de RH,,EGUILLEN,no,2,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9052,Contraloria General,,JMEDINA,no,4,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9056,Gerencia FP & TI,,LEDIAZ,no,4,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9058,Gerencia de Tesorería,,LEDIAZ,no,5,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9062,Gerencia de Planeación Financiera,,CREDONDO,no,5,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9074,Gerencia de Auditoria y Proyectos Especiales,,VMSILVA,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2025,9079,Gcia Corporativa TI,,JAPEREZ,no,3,no,yes,yes,yes,0,?,,yes,17/09/24,rpalacio
+2026,9000,Presidente Ejecutivo del Consejo de Administración,,SCISNEROS,no,1,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9001,Contraloría Presidencia,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9004,Seguridad,,SCISNEROS,no,2,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9005,Holding,,JMEDINA,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9010,Gastos Especiales,,JMEDINA,no,2,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9020,Dirección de Recursos Humanos,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9022,Direccion de RH,,EGUILLEN,no,2,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9025,Administracion de la Oficina,,MGUTIERREZ,no,4,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9052,Contraloria General,,JMEDINA,no,4,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9056,Gerencia FP & TI,,LEDIAZ,no,4,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9058,Gerencia de Tesorería,,LEDIAZ,no,5,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9060,Dirección de Finanzas,,JSANCHEZ,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9062,Gerencia de Planeación Financiera,,CREDONDO,no,5,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9063,Gerencia Fiscal,,JMAGALLA,no,4,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9070,Dirección Jurídica,,JPROSAS,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9074,Gerencia de Auditoria y Proyectos Especiales,,VMSILVA,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9077,Dir. Gral. Rassini Norteamérica,,SSOSA,no,2,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9078,Gcia. de Planeación Estr. y Proyectos Especiales,,MPEREZ,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+2026,9079,Gcia Corporativa TI,,JAPEREZ,no,3,no,yes,yes,yes,0,?,,yes,6/1/2026,rpalacio
+?,ADCONSA,ADCONSA,Solo para sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO
+?,ADCONSA,ADCONSA,Sólo para sintes,,no,0,no,no,no,no,0,?,,no,27/02/03,TODO

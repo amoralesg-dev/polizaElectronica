@@ -1,0 +1,20 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'ms-poliza-electronica'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['localhost:8084']
+        labels:
+          application: 'ms-poliza-electronica'
+          environment: 'local'
+
+  - job_name: 'ms-workflow'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      - targets: ['localhost:8085']
+        labels:
+          application: 'ms-workflow'
+          environment: 'local'

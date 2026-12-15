@@ -1,0 +1,26 @@
+{
+  "/employee-portal/api": {
+    "target": "http://localhost:8083",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info"
+  },
+  "/employee-portal/oauth2": {
+    "target": "http://localhost:8083",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info"
+  },
+  "/employee-portal/.well-known": {
+    "target": "http://localhost:8083",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info"
+  },
+  "/employee-portal/connect": {
+    "target": "http://localhost:8083",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "info"
+  }
+}

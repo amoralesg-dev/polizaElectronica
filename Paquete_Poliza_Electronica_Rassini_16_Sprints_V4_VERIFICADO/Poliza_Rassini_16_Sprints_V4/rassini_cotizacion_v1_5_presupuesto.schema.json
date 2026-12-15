@@ -1,0 +1,951 @@
+{
+  "name": "rassini_cotizacion_v1_5_presupuesto",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "proveedor": {
+        "type": "object",
+        "properties": {
+          "razonSocial": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rfc": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contactoNombre": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contactoCorreo": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contactoTelefono": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "razonSocial",
+          "rfc",
+          "contactoNombre",
+          "contactoCorreo",
+          "contactoTelefono"
+        ],
+        "additionalProperties": false
+      },
+      "cotizacion": {
+        "type": "object",
+        "properties": {
+          "folio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fechaEmision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fechaVencimiento": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "vigenciaTexto": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "proyecto": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tipoDocumento": {
+            "type": "string",
+            "enum": [
+              "cotizacion",
+              "propuesta_comercial",
+              "contrato",
+              "orden_compra",
+              "otro",
+              "no_determinado"
+            ],
+            "description": "Naturaleza explícita del archivo, no del eventual servicio. Propuesta no equivale a contrato firmado."
+          },
+          "estadoFormalizacion": {
+            "type": "string",
+            "enum": [
+              "firmado",
+              "aceptado_no_firmado",
+              "pendiente_aceptacion",
+              "borrador",
+              "no_acreditado"
+            ],
+            "description": "Firmado solo con evidencia documental de firma/acuerdo formal; una vigencia y precios no prueban aceptación. No acreditado si no se sabe."
+          },
+          "cliente": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "moneda": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "folio",
+          "fechaEmision",
+          "fechaVencimiento",
+          "vigenciaTexto",
+          "proyecto",
+          "tipoDocumento",
+          "estadoFormalizacion",
+          "cliente",
+          "moneda"
+        ],
+        "additionalProperties": false
+      },
+      "escenarios": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "nombre": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "naturalezaPrecio": {
+              "type": "string",
+              "enum": [
+                "firme",
+                "estimado",
+                "referencial",
+                "no_determinado"
+              ],
+              "description": "Naturaleza comercial del precio del escenario documentada, no inferida. Orden de magnitud = estimado; null conceptual = no_determinado."
+            },
+            "duracionMeses": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "subtotal": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Subtotal documental, conservar valor exacto aunque difiera de suma de partidas; no corregirlo automáticamente."
+            },
+            "descuento": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "iva": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "tasaIva": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "total": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "TOTAL FINAL CON IMPUESTOS sólo si el documento lo declara expresamente e inequívocamente. Si únicamente se declara subtotal antes de IVA y el IVA no tiene monto, total=null; NUNCA copiar subtotal a total. Si el documento identifica explícitamente total sin impuestos como tal, no tratarlo como total fiscal."
+            },
+            "partidas": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "idPartida": {
+                    "type": "string",
+                    "description": "Identificador secuencial interno único al escenario: P001, P002, P003. Es una clave técnica, nunca un número de partida atribuido al proveedor. El backend verificará y, si procede, regenerará."
+                  },
+                  "numero": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "codigo": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "descripcion": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "grupoAplicacion": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Planta, centro, sede, módulo o categoría a la que corresponde la partida; null cuando no existe distinción documental."
+                  },
+                  "cantidad": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "unidad": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "precioUnitario": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "importe": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "tipoImporte": {
+                    "type": "string",
+                    "enum": [
+                      "incluido_en_subtotal",
+                      "opcional_no_incluido",
+                      "referencial_no_incluido",
+                      "no_determinado"
+                    ],
+                    "description": "Participación en el subtotal declarado. No clasificar opcional/referencial como incluido cuando documento lo excluye; si no es inequívoco, no_determinado."
+                  },
+                  "pagina": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "origen": {
+                    "type": "string",
+                    "enum": [
+                      "tabla",
+                      "resumen",
+                      "texto",
+                      "otro"
+                    ]
+                  },
+                  "observacion": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "anticipo": {
+                    "type": "object",
+                    "description": "Aplicación documental de la regla de anticipo a esta partida; importes calculados únicamente por Spring Boot. Nunca inferir un cero a partir de ausencia.",
+                    "properties": {
+                      "estado": {
+                        "type": "string",
+                        "enum": [
+                          "identificado",
+                          "no_requerido",
+                          "no_especificado",
+                          "condicionado"
+                        ],
+                        "description": "Si cláusula de crédito preaprobado puede sustituir anticipo, usar condicionado; la excepción se conserva en excepcionPorCredito."
+                      },
+                      "origenRegla": {
+                        "type": "string",
+                        "enum": [
+                          "partida",
+                          "categoria",
+                          "general",
+                          "no_especificado"
+                        ],
+                        "description": "Precedencia: partida > categoría > general. Sin coincidencia usar no_especificado."
+                      },
+                      "porcentaje": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "description": "50 significa 50%; null cuando no está indicado. No calcular."
+                      },
+                      "pagina": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "evidenciaTextual": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Fragmento textual exacto del documento actual que fundamenta el anticipo. null cuando es no_especificado. Verificar literalidad en backend."
+                      }
+                    },
+                    "required": [
+                      "estado",
+                      "origenRegla",
+                      "porcentaje",
+                      "pagina",
+                      "evidenciaTextual"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "idPartida",
+                  "numero",
+                  "codigo",
+                  "descripcion",
+                  "grupoAplicacion",
+                  "cantidad",
+                  "unidad",
+                  "precioUnitario",
+                  "importe",
+                  "tipoImporte",
+                  "pagina",
+                  "origen",
+                  "observacion",
+                  "anticipo"
+                ],
+                "additionalProperties": false,
+                "description": "Partidas de tabla y conceptos económicos presentes sólo en resumen; evitar duplicados. Cada elemento lleva un idPartida para establecer relaciones sin depender de códigos de fabricante o numeración original."
+              },
+              "description": "Incluye todos los conceptos económicos documentados, incluidos opcionales y referenciales, sin doble conteo. tipoImporte explicita su pertenencia a subtotal."
+            },
+            "notas": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/textoPagina"
+              },
+              "description": "Información complementaria sin duplicar las advertencias prioritarias."
+            },
+            "anticipos": {
+              "type": "object",
+              "properties": {
+                "anticipoGeneral": {
+                  "type": "object",
+                  "description": "Condición comercial del conjunto de partidas, solo si explícita. Anticipo general se hereda por partida, no constituye un cargo económico adicional.",
+                  "properties": {
+                    "estado": {
+                      "type": "string",
+                      "enum": [
+                        "identificado",
+                        "no_requerido",
+                        "no_especificado",
+                        "condicionado"
+                      ]
+                    },
+                    "porcentaje": {
+                      "type": [
+                        "number",
+                        "null"
+                      ],
+                      "description": "50 significa 50%; null cuando no existe una única tasa general explícita."
+                    },
+                    "condicion": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "evidenciaTextual": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Cláusula breve literal que acredita un anticipo general; null si no existe."
+                    }
+                  },
+                  "required": [
+                    "estado",
+                    "porcentaje",
+                    "condicion",
+                    "evidenciaTextual"
+                  ],
+                  "additionalProperties": false
+                },
+                "reglas": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "conceptoAplicable": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "porcentaje": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "description": "Porcentaje como 50 para 50%, no 0.5; null si no está explícito."
+                      },
+                      "importeFijoDeclarado": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "description": "Solo un importe monetario de anticipo expresamente indicado en el PDF; nunca calcularlo."
+                      },
+                      "condicionParaPago": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      },
+                      "pagina": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      },
+                      "evidenciaTextual": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Fragmento literal del documento actual que acredita la regla. null si no se puede identificar; en ese caso revisión necesaria."
+                      },
+                      "idsPartidas": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Claves técnicas P001, P002, etc de las partidas que la regla cubre. No son los códigos del fabricante. Evitar reglas de alcance duplicado."
+                      }
+                    },
+                    "required": [
+                      "conceptoAplicable",
+                      "idsPartidas",
+                      "porcentaje",
+                      "importeFijoDeclarado",
+                      "condicionParaPago",
+                      "pagina",
+                      "evidenciaTextual"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "description": "Únicamente reglas particulares o por categoría presentes en PDF. No repetir la misma regla para cada concepto de la categoría; representar aplicación mediante idsPartidas. No generar regla si el anticipo es general para todo el escenario."
+                },
+                "excepcionPorCredito": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "anticipoGeneral",
+                "reglas",
+                "excepcionPorCredito"
+              ],
+              "additionalProperties": false,
+              "description": "Solo anticipos y sus reglas de aplicación. Pagos en calendarioPagos, incluso la cuota de anticipo; prohibido duplicar valor al calcular."
+            },
+            "calendarioPagos": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "idPago": {
+                    "type": "string",
+                    "description": "Identificador secuencial único por escenario: PG001, PG002. No equivale al número original del documento."
+                  },
+                  "idPagoRelacionado": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Para tipoRegistro=excepcion, idPago del pago original cuya fecha/condición cambia; null en pagos ordinarios. No inventar vínculo si es ambiguo."
+                  },
+                  "tipoRegistro": {
+                    "type": "string",
+                    "enum": [
+                      "pago",
+                      "excepcion",
+                      "referencial"
+                    ],
+                    "description": "pago: obligación programada incluida; excepcion: modificación de fecha/condición que NO se suma como nuevo pago; referencial: calendario informativo u opcional no contratado."
+                  },
+                  "tipoPago": {
+                    "type": "string",
+                    "enum": [
+                      "anticipo",
+                      "contra_entrega",
+                      "contra_avance",
+                      "contra_finalizacion",
+                      "periodico",
+                      "renovacion",
+                      "otro",
+                      "no_determinado"
+                    ],
+                    "description": "NET 30 solo sin cuota/hito de pago NO constituye un registro en calendarioPagos."
+                  },
+                  "conceptoAplicable": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "idsPartidas": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "Claves P001 etc para pago específico. [] para condiciones que aplican globalmente al escenario. Para una excepción, solo partidas afectadas."
+                  },
+                  "porcentaje": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "description": "Porcentaje documental, nunca inferir por división. Si existe valor fijo sin porcentaje, null."
+                  },
+                  "importeFijoDeclarado": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "description": "Monto explícito del pago, no calcular."
+                  },
+                  "fechaLimite": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "YYYY-MM-DD si fecha calendario explícita inequívoca. Para pagos relativos al evento, null y conservar texto en hitoPago."
+                  },
+                  "hitoPago": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Hito, plazo relativo o contexto temporal tal como está en el PDF."
+                  },
+                  "periodicidad": {
+                    "type": "string",
+                    "enum": [
+                      "unico",
+                      "mensual",
+                      "bimestral",
+                      "trimestral",
+                      "semestral",
+                      "anual",
+                      "por_hito",
+                      "no_especificado"
+                    ],
+                    "description": "Periodicidad documental del pago o renovación."
+                  },
+                  "pagina": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "evidenciaTextual": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Cita literal breve. Si no se acredita el hecho, registrar observación y no inventar."
+                  }
+                },
+                "required": [
+                  "idPago",
+                  "idPagoRelacionado",
+                  "tipoRegistro",
+                  "tipoPago",
+                  "conceptoAplicable",
+                  "idsPartidas",
+                  "porcentaje",
+                  "importeFijoDeclarado",
+                  "fechaLimite",
+                  "hitoPago",
+                  "periodicidad",
+                  "pagina",
+                  "evidenciaTextual"
+                ],
+                "additionalProperties": false,
+                "description": "Pago principal, pago/renovación futura, referencia opcional o excepción de otro pago. No duplicar importes al registrar excepciones."
+              },
+              "description": "Hitos o cuotas documentales con fechas, pagos recurrentes y excepciones. Renovación no se suma como cargo inicial salvo que el PDF la incluya expresamente. No crear nuevas anualidades por extrapolación."
+            },
+            "analisisPresupuestal": {
+              "type": "object",
+              "properties": {
+                "tipoCompromiso": {
+                  "type": "string",
+                  "enum": [
+                    "pago_unico",
+                    "pagos_diferidos",
+                    "suscripcion_recurrente",
+                    "mantenimiento_recurrente",
+                    "mixto",
+                    "no_determinado"
+                  ],
+                  "description": "Clasificación de estructura económica; no confundir plazo de servicio con fraccionamiento del pago."
+                },
+                "vigenciaPlurianual": {
+                  "type": "string",
+                  "enum": [
+                    "si",
+                    "no",
+                    "posible",
+                    "no_determinado"
+                  ],
+                  "description": "SI si prestación/servicio abarca más de un año presupuestal y hay fechas o recurrencia explícitas suficientes; una duración 36 meses implica posible cruce, pero sin inicio exacto no asignar ejercicios."
+                },
+                "pagosEnMultiplesEjercicios": {
+                  "type": "string",
+                  "enum": [
+                    "si",
+                    "no",
+                    "posible",
+                    "no_determinado"
+                  ],
+                  "description": "SI solo si el calendario del PDF contiene fechas absolutas de pagos incluidas en dos o más años; NO solo si fechas muestran un año; posible para cuotas recurrentes sin años exactos. Duración de 36 meses NO prueba pagos plurianuales."
+                },
+                "obligacionContractualAcreditada": {
+                  "type": "string",
+                  "enum": [
+                    "si",
+                    "no",
+                    "no_determinado"
+                  ],
+                  "description": "SI solo cuando la aceptación/firma u obligación es acreditable en el PDF. Un cronograma en propuesta no certifica compromiso ya contratado."
+                },
+                "renovacionAutomatica": {
+                  "type": "string",
+                  "enum": [
+                    "si",
+                    "no",
+                    "no_especificado"
+                  ],
+                  "description": "No inferir renovación automática por soporte anual, licencia de 36 meses o un pago en enero."
+                },
+                "inicioPrestacion": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Fecha exacta YYYY-MM-DD únicamente si declarada inequívocamente; no deducir de fecha de emisión."
+                },
+                "finPrestacion": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Fecha exacta YYYY-MM-DD únicamente si declarada inequívocamente; no sumar meses para rellenarla."
+                },
+                "ejerciciosIdentificados": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  },
+                  "description": "Solo años calendario respaldados por fechas de pagos o anualidades específicas, únicos y ordenados. No incluir los años de una duración sin inicio."
+                },
+                "distribucionEjercicios": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "ejercicio": {
+                        "type": "integer",
+                        "description": "Año calendario AAAA de fecha absoluta de pagos o anualidad explícita; NO construir a partir de duración de servicio."
+                      },
+                      "idsPagos": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Pagos ordinarios (tipoRegistro=pago) del escenario con fecha absoluta dentro del ejercicio. No incluir excepción ni referencia."
+                      },
+                      "importeAnualDeclarado": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "description": "Solo si el PDF expresa directamente un total para ese ejercicio. Si se deduce sumando cuotas, null: backend calcula BigDecimal."
+                      },
+                      "evidenciaTextual": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Cita LITERAL que sustenta el año o monto anual explícito; null si año deriva de fechas absolutas de pagos."
+                      },
+                      "pagina": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "ejercicio",
+                      "idsPagos",
+                      "importeAnualDeclarado",
+                      "evidenciaTextual",
+                      "pagina"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Agrupación de pagos por año; representa programación documental, NO aprobación presupuestal ni contrato firmado."
+                  },
+                  "description": "Agrupar pagos con fecha absoluta por ejercicio; sin fecha absoluta dejar vacío, aunque haya cuotas o meses documentales."
+                },
+                "observacionPresupuestal": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Resumen del significado para presupuesto: qué está comprometido, qué es programado y qué queda sin monto/ejercicio. No inventar prorrateos, impuestos ni desembolsos."
+                }
+              },
+              "required": [
+                "tipoCompromiso",
+                "vigenciaPlurianual",
+                "pagosEnMultiplesEjercicios",
+                "obligacionContractualAcreditada",
+                "renovacionAutomatica",
+                "inicioPrestacion",
+                "finPrestacion",
+                "ejerciciosIdentificados",
+                "distribucionEjercicios",
+                "observacionPresupuestal"
+              ],
+              "additionalProperties": false,
+              "description": "Análisis documental de pagos por año calendario (enero-diciembre como referencia de clasificación, NO afirmación del año fiscal interno de Rassini). Confirmación de presupuesto interno corresponde al ERP."
+            }
+          },
+          "required": [
+            "nombre",
+            "naturalezaPrecio",
+            "duracionMeses",
+            "subtotal",
+            "descuento",
+            "iva",
+            "tasaIva",
+            "total",
+            "partidas",
+            "notas",
+            "anticipos",
+            "calendarioPagos",
+            "analisisPresupuestal"
+          ],
+          "additionalProperties": false
+        },
+        "description": "Una entrada por cada escenario u oferta independiente. No confundir subtotal con total cuando el IVA no está declarado."
+      },
+      "condicionesComerciales": {
+        "type": "object",
+        "properties": {
+          "formaPago": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "diasCredito": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Solo plazo general de crédito/facturas (NET 30, 30 días después de facturación). NO inferir díasCredito de saldo a 30 días posterior a anticipo."
+          },
+          "plazoEntrega": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "garantias": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "penalizaciones": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "exclusiones": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "responsabilidadesCliente": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "responsabilidadesProveedor": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          }
+        },
+        "required": [
+          "formaPago",
+          "diasCredito",
+          "plazoEntrega",
+          "garantias",
+          "penalizaciones",
+          "exclusiones",
+          "responsabilidadesCliente",
+          "responsabilidadesProveedor"
+        ],
+        "additionalProperties": false
+      },
+      "informacionTecnica": {
+        "type": "object",
+        "properties": {
+          "alcance": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "entregables": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "especificaciones": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          },
+          "licenciasSuscripciones": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/textoPagina"
+            }
+          }
+        },
+        "required": [
+          "alcance",
+          "entregables",
+          "especificaciones",
+          "licenciasSuscripciones"
+        ],
+        "additionalProperties": false
+      },
+      "observaciones": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "tipo": {
+              "type": "string",
+              "enum": [
+                "dato_faltante",
+                "inconsistencia",
+                "ambiguedad",
+                "riesgo",
+                "otro"
+              ]
+            },
+            "descripcion": {
+              "type": "string",
+              "description": "Describe el hallazgo y sus cifras o conceptos, sin inventar evidencia. No confundir conciliación explicada y discrepancia real."
+            },
+            "pagina": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "tipo",
+            "descripcion",
+            "pagina"
+          ],
+          "additionalProperties": false
+        },
+        "description": "Inconsistencias financieras, monedas equivocadas dentro de textos, conflictos de alcance y presupuesto multiejercicio cuando existe evidencia. No inferir compromiso legal."
+      }
+    },
+    "required": [
+      "proveedor",
+      "cotizacion",
+      "escenarios",
+      "condicionesComerciales",
+      "informacionTecnica",
+      "observaciones"
+    ],
+    "additionalProperties": false,
+    "$defs": {
+      "textoPagina": {
+        "type": "object",
+        "properties": {
+          "texto": {
+            "type": "string"
+          },
+          "pagina": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "texto",
+          "pagina"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "description": "Extractor Rassini v1.5: preserva v1.4 e incorpora identidad documental, formalización, vigencia plurianual, pagos por ejercicios presupuestales y reglas estrictas de IVA/moneda."
+  }
+}

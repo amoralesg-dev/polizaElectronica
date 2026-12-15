@@ -1,0 +1,205 @@
+{
+  "proveedor": {
+    "razonSocial": "Ejemplo",
+    "rfc": "Ejemplo",
+    "contactoNombre": "Ejemplo",
+    "contactoCorreo": "Ejemplo",
+    "contactoTelefono": "Ejemplo"
+  },
+  "cotizacion": {
+    "folio": "Ejemplo",
+    "fechaEmision": "2026-11-18",
+    "fechaVencimiento": "2026-11-18",
+    "vigenciaTexto": "Ejemplo",
+    "proyecto": "Ejemplo",
+    "tipoDocumento": "cotizacion",
+    "estadoFormalizacion": "firmado",
+    "cliente": "Ejemplo",
+    "moneda": "Ejemplo"
+  },
+  "escenarios": [
+    {
+      "nombre": "Ejemplo",
+      "naturalezaPrecio": "firme",
+      "duracionMeses": 1,
+      "subtotal": 100.5,
+      "descuento": 100.5,
+      "iva": 100.5,
+      "tasaIva": 100.5,
+      "total": 100.5,
+      "partidas": [
+        {
+          "idPartida": "P001",
+          "numero": "Ejemplo",
+          "codigo": "Ejemplo",
+          "descripcion": "Ejemplo",
+          "grupoAplicacion": "Ejemplo",
+          "cantidad": 100.5,
+          "unidad": "Ejemplo",
+          "precioUnitario": 100.5,
+          "importe": 100.5,
+          "tipoImporte": "incluido_en_subtotal",
+          "pagina": 1,
+          "origen": "tabla",
+          "observacion": "Ejemplo",
+          "anticipo": {
+            "estado": "identificado",
+            "origenRegla": "partida",
+            "porcentaje": 100.5,
+            "pagina": 1,
+            "evidenciaTextual": "Ejemplo"
+          }
+        }
+      ],
+      "notas": [
+        {
+          "texto": "Ejemplo",
+          "pagina": 1
+        }
+      ],
+      "anticipos": {
+        "anticipoGeneral": {
+          "estado": "identificado",
+          "porcentaje": 100.5,
+          "condicion": "Ejemplo",
+          "evidenciaTextual": "Ejemplo"
+        },
+        "reglas": [
+          {
+            "conceptoAplicable": "Ejemplo",
+            "porcentaje": 100.5,
+            "importeFijoDeclarado": 100.5,
+            "condicionParaPago": "Ejemplo",
+            "pagina": 1,
+            "evidenciaTextual": "Ejemplo",
+            "idsPartidas": [
+              "P001"
+            ]
+          }
+        ],
+        "excepcionPorCredito": "Ejemplo"
+      },
+      "calendarioPagos": [
+        {
+          "idPago": "PG001",
+          "idPagoRelacionado": "PG001",
+          "tipoRegistro": "pago",
+          "tipoPago": "anticipo",
+          "conceptoAplicable": "Ejemplo",
+          "idsPartidas": [
+            "P001"
+          ],
+          "porcentaje": 100.5,
+          "importeFijoDeclarado": 100.5,
+          "fechaLimite": "2026-11-18",
+          "hitoPago": "Ejemplo",
+          "periodicidad": "unico",
+          "pagina": 1,
+          "evidenciaTextual": "Ejemplo"
+        }
+      ],
+      "analisisPresupuestal": {
+        "tipoCompromiso": "pago_unico",
+        "vigenciaPlurianual": "si",
+        "pagosEnMultiplesEjercicios": "si",
+        "obligacionContractualAcreditada": "si",
+        "renovacionAutomatica": "si",
+        "inicioPrestacion": "2026-11-18",
+        "finPrestacion": "2026-11-18",
+        "ejerciciosIdentificados": [
+          2026
+        ],
+        "distribucionEjercicios": [
+          {
+            "ejercicio": 2026,
+            "idsPagos": [
+              "PG001"
+            ],
+            "importeAnualDeclarado": 100.5,
+            "evidenciaTextual": "Ejemplo",
+            "pagina": 1
+          }
+        ],
+        "observacionPresupuestal": "Ejemplo"
+      }
+    }
+  ],
+  "condicionesComerciales": {
+    "formaPago": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "diasCredito": 1,
+    "plazoEntrega": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "garantias": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "penalizaciones": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "exclusiones": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "responsabilidadesCliente": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "responsabilidadesProveedor": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ]
+  },
+  "informacionTecnica": {
+    "alcance": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "entregables": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "especificaciones": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ],
+    "licenciasSuscripciones": [
+      {
+        "texto": "Ejemplo",
+        "pagina": 1
+      }
+    ]
+  },
+  "observaciones": [
+    {
+      "tipo": "dato_faltante",
+      "descripcion": "Ejemplo",
+      "pagina": 1
+    }
+  ]
+}

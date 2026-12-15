@@ -1,0 +1,22 @@
+# Secrets & local test credentials
+.env
+.env.*
+passPruebas.xlsx
+usuarios pruebaslocalesflujos.xlsx
+*.pem
+*.key
+
+# Office temp lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Logs, Temp & OS
+logs/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

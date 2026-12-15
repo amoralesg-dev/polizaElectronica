@@ -1,0 +1,18 @@
+RASSINI | PÓLIZA ELECTRÓNICA — V4.0 | 16 SPRINTS
+
+Esta carpeta reemplaza completamente el paquete original de 8 sprints. Extraer en una carpeta NUEVA para evitar mezclar archivos.
+Alcance: los cuatro procesos de Master Proveedores.pdf, hasta continuidad de pago e Integrity.
+Calendario objetivo: 23/11/2026 a 09/07/2027; 16 sprints; 85 tareas; 992 h de trabajo; 1,256 h de capacidad efectiva; 264 h de reserva (21.0%). Dedicación completa y calendario sujetos a confirmación.
+
+ARCHIVOS PRINCIPALES
+- Plan_Proyecto_Poliza_Electronica_Rassini.docx: Word, alcance integral.
+- Plan_Sprints_Poliza_Electronica_Rassini.xlsx: Excel, 16 sprints y seguimiento.
+- 01 a 04 PNG: arquitectura integral, cadena, motor y ruta.
+- Prompts_AGY: 00_Reglas_permanentes.md + SPRINT-01.md a SPRINT-16.md.
+- PDF maestro, informe de pruebas v1.5, prompt y esquema JSON originales.
+
+USO DE AGY
+1. Abrir el workspace con los tres proyectos y referencias existentes; no modificar las referencias.
+2. Compartir reglas permanentes y exclusivamente el prompt del sprint autorizado. Inventariar primero lo ya creado por el prompt maestro anterior.
+3. Verificar entregables, código, compilación, pruebas y bloqueos; completar Excel y autorizar siguiente sprint.
+4. Las integraciones del PDF necesitan contratos/autorización; no crear conectores especulativos ni conector Board. No usar mocks como producción.

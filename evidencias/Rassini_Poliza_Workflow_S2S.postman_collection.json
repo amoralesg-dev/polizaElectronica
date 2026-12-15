@@ -1,0 +1,79 @@
+{
+  "info": {
+    "name": "Rassini - Póliza Electrónica & Workflow OAuth2 S2S (Sprint 01)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "iam_base_url", "value": "http://localhost:8083/employee-portal" },
+    { "key": "poliza_base_url", "value": "http://localhost:8084" },
+    { "key": "workflow_base_url", "value": "http://localhost:8085" },
+    { "key": "client_id", "value": "poliza-electronica-service" },
+    { "key": "client_secret", "value": "<CONFIGURAR_SECRETO_LOCAL>" },
+    { "key": "s2s_token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. IAM - Obtener Token Técnico (Client Credentials)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status 200', () => pm.response.to.have.status(200));",
+              "const json = pm.response.json();",
+              "pm.collectionVariables.set('s2s_token', json.access_token);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "basic",
+          "basic": [
+            { "key": "username", "value": "{{client_id}}", "type": "string" },
+            { "key": "password", "value": "{{client_secret}}", "type": "string" }
+          ]
+        },
+        "header": [{ "key": "Content-Type", "value": "application/x-www-form-urlencoded" }],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            { "key": "grant_type", "value": "client_credentials" },
+            { "key": "scope", "value": "workflow.invoke" }
+          ]
+        },
+        "url": "{{iam_base_url}}/oauth2/token"
+      }
+    },
+    {
+      "name": "2. ms-workflow - Consultar Definiciones con Token S2S",
+      "request": {
+        "method": "GET",
+        "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{s2s_token}}", "type": "string" }] },
+        "url": "{{workflow_base_url}}/api/v1/workflows/definitions?applicationCode=POLIZA_ELECTRONICA"
+      }
+    },
+    {
+      "name": "3. ms-workflow - Sin Token (Esperado 401)",
+      "request": {
+        "method": "GET",
+        "url": "{{workflow_base_url}}/api/v1/workflows/definitions"
+      }
+    },
+    {
+      "name": "4. ms-poliza-electronica - Actuator Health",
+      "request": {
+        "method": "GET",
+        "url": "{{poliza_base_url}}/actuator/health"
+      }
+    },
+    {
+      "name": "5. ms-workflow - Actuator Health",
+      "request": {
+        "method": "GET",
+        "url": "{{workflow_base_url}}/actuator/health"
+      }
+    }
+  ]
+}
